@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "teamhud",
+  "version": "${version}",
+  "name": "Team HUD",
+  "description": "Client-side movable HUD showing your teammates' coordinates and health.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.teamhud.TeamHudClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.1 <1.21.6",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
